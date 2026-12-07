@@ -1951,7 +1951,7 @@ function frame(now) {
 // Rodada parada há mais de ROUND_DAYS fecha sozinha.
 const DEFAULT_PLAYERS = [{ id: 'pai', name: 'Vogel Pai', color: '#ff7a1a', order: 1 }, { id: 'filho', name: 'Vogel Filho', color: '#2be4ff', order: 2 }];
 const PALETTE = ['#3dff9a', '#ffd23f', '#ff2a6d', '#b04dff', '#7fd4ff', '#ff9ad5', '#c6ff3d'];
-const ROUND_DAYS = 7;
+const ROUND_DAYS = 30;
 const CORE = ['pai', 'filho']; // a rodada só espera por eles
 const DB = { db: null, ready: false, duels: [], players: DEFAULT_PLAYERS.slice(), playersReady: false, playersErr: null, local: false };
 const PL = id => DB.players.find(p => p.id === id) || DEFAULT_PLAYERS.find(p => p.id === id) || { id, name: id, color: '#cccccc' };
